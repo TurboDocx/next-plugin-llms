@@ -1,4 +1,4 @@
-[![TurboDocx](./banner.png)](https://www.turbodocx.com)
+[![TurboDocx llms.txt plugin for Next.js](./banner.png)](https://www.turbodocx.com)
 
 # @turbodocx/next-plugin-llms
 
